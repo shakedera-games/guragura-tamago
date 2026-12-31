@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ぐらぐらたまごのデータ</title>
+<meta name="description" content="底の丸い台にスマホをのせて、かたむけて、たまごを巣まで転がすゲーム「ぐらぐらたまご」。台の3Dプリントのデータと、画面のゲーム。">
+<meta property="og:title" content="ぐらぐらたまごのデータ"><meta property="og:type" content="website">
+<style>
+:root{--ji:#1d2430;--usui:#5b6575;--sen:#d5dae2;--kami:#f4f6f9;--shiro:#fff;--aka:#d3302f;--ao:#2457c5;--midori:#1a8536;--daidai:#b8520a;--yoru:#12161f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--kami);color:var(--ji);font:16px/1.8 "BIZ UDPGothic","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif}
+.w{max-width:820px;margin:0 auto;padding:0 16px}
+header{background:var(--yoru);color:#fff;padding:36px 0 28px}
+h1{font-size:clamp(26px,6.5vw,42px);line-height:1.3;margin:0 0 8px;text-wrap:balance}header p{margin:0;color:#c5cddb}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}nav a{color:#fff;text-decoration:none;border:1px solid #465168;border-radius:8px;padding:8px 14px;min-height:44px;display:flex;align-items:center}
+nav a:hover{background:#263045}
+section{padding:36px 0;border-bottom:1px solid var(--sen)}h2{font-size:24px;line-height:1.4;margin:0 0 8px}h3{font-size:17px;margin:24px 0 6px}
+p{margin:0 0 12px}small,.usui{color:var(--usui);font-size:14px}a{color:var(--ao)}ol,ul{margin:0 0 12px;padding-left:1.4em}li+li{margin-top:4px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:10px;border:0;background:var(--ao);color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.b:hover{filter:brightness(1.12)}.b.n{background:var(--shiro);color:var(--ji);border:1px solid #98a2b3}.r{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+pre{margin:0;background:var(--yoru);color:#dfe6f2;border-radius:10px;padding:16px;height:420px;overflow:auto;font:13px/1.6 "BIZ UDGothic",Consolas,Menlo,monospace;tab-size:2}
+.hyo{overflow-x:auto;margin:0 0 12px}table{border-collapse:collapse;width:100%;background:var(--shiro)}th,td{text-align:left;padding:10px 12px;border:1px solid var(--sen)}th{background:#e8ecf2;font-weight:700;white-space:nowrap}
+td b{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-1px;border:1px solid #0003}td.a{font-weight:700;white-space:nowrap}
+table.p td:nth-child(2),table.p td:nth-child(3){white-space:nowrap}table.p a{display:inline-block;padding:4px 0}
+.zu svg{display:block;min-width:640px;width:100%;height:auto}.e{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0}figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--sen)}figcaption{font-size:14px;color:var(--usui);line-height:1.6;margin-top:6px}
+.chu{background:#fff4e6;border-left:5px solid var(--daidai);padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}.chu p:last-child,.chu ul:last-child{margin-bottom:0}
+footer{padding:28px 0 48px;color:var(--usui);font-size:14px}
+@media(max-width:480px){th,td{padding:9px 8px;font-size:15px}}
+table.p td:nth-child(2){white-space:normal}table.p td.n{white-space:nowrap}table.p small{display:block}
+header img{display:block;width:100%;height:auto;border-radius:10px;margin:20px 0 4px}code{font-family:"BIZ UDGothic",Consolas,Menlo,monospace;font-size:15px}
+</style></head><body>
+<header><div class="w"><h1>ぐらぐらたまごのデータ</h1><p>底の丸い台にスマホをのせて、かたむけて、たまごを巣まで転がすゲームです。台は3Dプリンターで、部品は2つ。電子工作も、ねじも、いりません。</p>
+<img src="e/asobu.jpg" alt="青い台にのせたスマホの角を、4本の手でおさえて、画面のたまごを転がしている図" width="960" height="600">
+<div class="r"><a class="b" href="asobu.html">ゲームを開く</a><a class="b n" href="guragura_tamago_all.zip" download>全部まとめてダウンロード（0.4MB）</a></div>
+<nav><a href="#yonde">先に読んでください</a><a href="#data">印刷データ</a><a href="#suru">刷り方と組み立て</a><a href="#asobu">ゲーム</a><a href="#kaeru">ほかのスマホに合わせる</a><a href="#tamago">たまごの動き</a></nav></div></header>
+<main>
+<section id="yonde"><div class="w"><h2>先に読んでください</h2>
+<div class="chu"><p><strong>台は、iPhone 15（ケースなし）の大きさです。</strong>ほかのスマホやケース付きでは、はまりません。<a href="#kaeru">形を変えて</a>刷ってください。</p><p><strong>スマホは、台にのっているだけです。</strong>さかさまにしたり、持って歩いたりすると落ちます。机の上で遊んでください。</p></div>
+<p>台は、作った本人が刷って、iPhone 15 をのせて、かたむけて遊べました。ただし「ゲームがおもしろくない」と思ったので、画面のゲームは10面で作るのを止めています。もっとおもしろくできた人は、動画のコメントで教えてください。</p></div></section>
+<section id="data"><div class="w"><h2>印刷データ</h2><p>色は自由です。大きさはミリ。サポートなしで刷る向きに置いてあります。</p>
+<div class="hyo"><table class="p"><thead><tr><th>部品</th><th>大きさ</th><th>時間・重さ</th></tr></thead><tbody><tr><td><a href="stl/dai_iphone15.stl" download>台の全部（2つの部品をならべた物）</a><small>dai_iphone15.stl</small></td><td class="n">188×136<br>高さ50</td><td class="n">2時間57分<br>67g</td></tr><tr><td><a href="stl/sumaho_uke.stl" download>スマホ受けだけ</a><small>sumaho_uke.stl</small></td><td class="n">188×112<br>高さ14</td><td class="n"></td></tr><tr><td><a href="stl/marui_soko.stl" download>丸い底だけ（立てた向き）</a><small>marui_soko.stl</small></td><td class="n">96×17<br>高さ50</td><td class="n"></td></tr></tbody></table></div>
+<p class="usui">時間と重さは、印刷ソフトの計算です。2つの部品の色を変えたい時は、1つずつのデータを使ってください。</p>
+<h3>ほかにいる物</h3><ul><li>テープを1枚</li></ul></div></section>
+<section id="suru"><div class="w"><h2>刷り方と組み立て</h2>
+<ul><li>PLA、0.4mmノズル、中の埋め方15%、サポートなし、外側ブリム5mm。本人が刷った設定です</li><li><strong>丸い底は、立てたまま刷ります。</strong>ねかせると、丸い面に段が付いて、カクカク転がります</li></ul>
+<div class="e">
+<figure><img src="e/bubun.jpg" alt="上にスマホ受け、下に丸い底" width="960" height="600" loading="lazy"><figcaption>1. 丸い底の四角い山を、スマホ受けの穴に、下からはめる</figcaption></figure>
+<figure><img src="e/tomeru.jpg" alt="まん中にテープをはったスマホ受け" width="960" height="600" loading="lazy"><figcaption>2. 上からテープを1枚はる。持ち上げた時に、底が落ちないようにするため</figcaption></figure>
+<figure><img src="e/noseta.jpg" alt="台にのせたスマホ" width="960" height="600" loading="lazy"><figcaption>3. スマホをのせる。カメラの窓が2つあるので、どちら向きでものる</figcaption></figure>
+<figure><img src="e/tomaru.jpg" alt="台がかたむいて、底のはしが机に当たった所" width="960" height="600" loading="lazy"><figcaption>角をおすとかたむく。計算では、8〜9度で机に当たって止まる</figcaption></figure></div></div></section>
+<section id="asobu"><div class="w"><h2>ゲーム</h2>
+<div class="r"><a class="b" href="asobu.html">ゲームを開く</a></div>
+<ol><li>スマホを台にのせて、まっすぐにする</li><li>「かたむけて あそぶ」をおす。iPhone では、動きと方向を使ってよいか聞かれるので、許可する</li><li>角をそっとおして、たまごを巣まで転がす。強くぶつかると、ひびが入る。3回でわれる</li></ol>
+<p>10面あります。穴、池、ワープ、きつね、氷、スイッチ、風が出てきます。スマホを持たない時は、「ゆびで ためす」で、指やマウスでも遊べます。</p>
+<ul><li>反対へ転がる時は、「ためす用の せってい」の「転がる 向き」を「ぎゃく」にしてください</li><li>記録は、そのスマホの中にだけ残ります。外へは何も送りません</li></ul>
+<p class="usui">かたむきで動くのを確かめたのは、iPhone 15 だけです。ほかのスマホでは確かめていません。</p></div></section>
+<section id="kaeru"><div class="w"><h2>ほかのスマホに合わせる</h2><p><a href="https://openscad.org/" rel="noopener">OpenSCAD</a>（無料）で <a href="scad/dai_iphone15.scad" download>dai_iphone15.scad</a> を開いて、先頭の数字を変えます。</p>
+<div class="hyo"><table><thead><tr><th>数字</th><th>意味</th><th>iPhone 15</th></tr></thead><tbody>
+<tr><td class="a"><code>PW PH PT</code></td><td>スマホの長さ、はば、厚み</td><td>147.6、71.63、7.8</td></tr>
+<tr><td class="a"><code>PKR</code></td><td>スマホの角の丸み</td><td>12</td></tr>
+<tr><td class="a"><code>CAM</code></td><td>カメラの出っぱり。はしからの始まり、終わり、高さ</td><td>1.22、37.15、3.48</td></tr>
+<tr><td class="a"><code>SUKI</code></td><td>スマホとかべのすき間（片側）</td><td>0.5</td></tr></tbody></table></div>
+<p>先頭の <code>PART</code> を <code>sara</code> にするとスマホ受け、<code>soko</code> にすると丸い底が出ます。</p>
+<p class="usui">大きさがかわると、横のボタンにかべが当たったり、かたむいて止まる角度が変わったりします。iPhone 15 のほかは、刷って確かめていません。</p></div></section>
+<section id="tamago"><div class="w"><h2>たまごの動きを変える</h2><p>ゲームは <a href="asobu.html" download="asobu.html">asobu.html</a> の1ファイルだけです。文字を直せるソフトで開いて、数字を変えると、動きが変わります。</p>
+<div class="hyo"><table><thead><tr><th>数字</th><th>変わる事</th></tr></thead><tbody>
+<tr><td class="a"><code>TAMAGO=1</code></td><td>たまごらしさ。0でまん丸の球、1.5で強い</td></tr>
+<tr><td class="a"><code>HAYASA=1</code></td><td>転がる速さ。大きいほど速い</td></tr>
+<tr><td class="a"><code>TATE=.25</code></td><td>縦に転がる時に、こえる山の高さ。1が本物のたまご。この台のかたむきでは、1だと縦に転がらない</td></tr>
+<tr><td class="a"><code>NAORI=.05</code></td><td>横向きに直ろうとする強さ</td></tr>
+<tr><td class="a"><code>YURE=.13</code></td><td>ゆれながら進む大きさ</td></tr>
+</tbody></table></div>
+<p>面は、<code>MEN</code> という数字の表です。穴は「横、たて、大きさ」の3つの数字を足すだけで、1つふえます。</p></div></section>
+</main><footer><div class="w">作った人：鮭寺の奴（YouTube）。形も色もプログラムも、自由に変えて作ってください。できた人は、動画のコメントで教えてください。</div></footer>
+</body></html>
